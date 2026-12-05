@@ -1,0 +1,54 @@
+{
+  "dataset": "Kaggle Medical Appointment No Shows",
+  "dataset_version": 5,
+  "license": "CC BY-NC-SA 4.0",
+  "n_rows": 110527,
+  "n_patients": 62299,
+  "split": "20 percent patient-group holdout",
+  "random_seed": 42,
+  "target": "1 means the patient did not show",
+  "best_params": {
+    "model__n_neighbors": 15
+  },
+  "cv_balanced_accuracy": 0.5908221583233123,
+  "threshold_selected_with_training_oof": {
+    "threshold": 0.4666666666666667,
+    "training_oof_f1": 0.37202342412301176
+  },
+  "knn_test": {
+    "accuracy": 0.5422490470139771,
+    "precision": 0.25983850403739905,
+    "recall": 0.6891343552750225,
+    "f1": 0.3773841120918462,
+    "balanced_accuracy": 0.5971808140011476,
+    "pr_auc": 0.2766176775203941,
+    "confusion_matrix": [
+      [
+        8892,
+        8708
+      ],
+      [
+        1379,
+        3057
+      ]
+    ]
+  },
+  "majority_baseline_test": {
+    "accuracy": 0.7986930477400617,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "balanced_accuracy": 0.5,
+    "pr_auc": 0.20130695225993828,
+    "confusion_matrix": [
+      [
+        17600,
+        0
+      ],
+      [
+        4436,
+        0
+      ]
+    ]
+  }
+}
